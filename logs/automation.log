@@ -1,0 +1,20 @@
+2026-02-17-22:20:43[main] INFO com.ui.tests.ProductCheckoutTest::setUp::27 Load the home page of website 
+2026-02-17-22:20:43[main] INFO com.ui.pages.HomePage::<init>::81 Launching the browswe CHROME 
+2026-02-17-22:20:46[main] INFO com.ui.pages.HomePage::goToWebsite::121 visiting the website https://automationpractice.techwithjatin.com/ 
+2026-02-17-22:20:50[main] INFO com.ui.pages.HomePage::goToLoginpage::39 trying to perform click to go to sign in page 
+2026-02-17-22:20:50[main] INFO com.ui.pages.HomePage::clickOn::136 Finding Element with the locatorBy.xpath: //a[contains(text(),'Sign in')] 
+2026-02-17-22:20:50[main] INFO com.ui.pages.HomePage::clickOn::139 Element found and performing click action 
+2026-02-17-22:20:51[main] INFO com.ui.pages.LoginPage::enterText::144 Finding Element with the locatorBy.id: email 
+2026-02-17-22:20:51[main] INFO com.ui.pages.LoginPage::enterText::148 Element found and now performing enter text 
+2026-02-17-22:20:51[main] INFO com.ui.pages.LoginPage::enterText::144 Finding Element with the locatorBy.id: passwd 
+2026-02-17-22:20:51[main] INFO com.ui.pages.LoginPage::enterText::148 Element found and now performing enter text 
+2026-02-17-22:20:51[main] INFO com.ui.pages.LoginPage::clickOn::136 Finding Element with the locatorBy.id: SubmitLogin 
+2026-02-17-22:20:52[main] INFO com.ui.pages.LoginPage::clickOn::139 Element found and performing click action 
+2026-02-17-22:20:52[main] INFO com.ui.pages.MyAccountPage::enterText::144 Finding Element with the locatorBy.xpath: //input[@id='search_query_top'] 
+2026-02-17-22:20:52[main] INFO com.ui.pages.MyAccountPage::enterText::148 Element found and now performing enter text 
+2026-02-17-22:20:52[main] INFO com.ui.pages.MyAccountPage::enterspecialKey::153 Finding Element with the locatorBy.xpath: //input[@id='search_query_top'] 
+2026-02-17-22:20:52[main] INFO com.ui.pages.MyAccountPage::enterspecialKey::155 Element found and now enter special key  
+2026-02-17-22:20:54[main] INFO com.ui.pages.SearchResultPage::getAllElements::195 Finding Element with the locatorBy.xpath: //h5[@itemprop='name']/a[contains(text(),'Printed Summer Dres')] 
+2026-02-17-22:20:54[main] INFO com.ui.pages.SearchResultPage::clickOn::131 Finding Element with the locator[[ChromeDriver: chrome on windows (fc2c33cc7b018b8901fe5062655f9a96)] -> xpath: //h5[@itemprop='name']/a[contains(text(),'Printed Summer Dres')]] 
+2026-02-17-22:20:56[main] INFO com.ui.pages.ProductDetailsPage::selectFromDropDown::160 Finding Element with the locatorBy.id: group_1 
+2026-02-17-22:20:56[main] INFO com.ui.pages.ProductDetailsPage::selectFromDropDown::164 Element found selecting the option from dropdown L 
